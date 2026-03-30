@@ -1,0 +1,5 @@
+{
+  "name": "Aura Dynamics",
+  "description": "Aura Dynamics landing page with interactive 3D network sphere and audio reactivity.",
+  "requestFramePermissions": ["microphone"]
+}
